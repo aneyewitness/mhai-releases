@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "6.0",
+  "versionCode": 61,
+  "versionName": "6.1",
   "apkUrl": "https://raw.githubusercontent.com/aneyewitness/mhai-releases/main/whoop-logger-latest.apk",
-  "changelog": "MHAI v6.0: Physiological Memory tab, Memory Engine (Meeting and Participant profiles, Positive Memory, Autonomic stress/recovery patterns), expanded Weekly Review details, and Highest Impact Today section."
+  "changelog": "MHAI v6.1: Major battery rescue (~15%/day down to ~2-4%/day via O(1) BLE ring buffer, incremental baseline updates, hardware-filtered BLE scanning & saved-MAC autoConnect, lifecycle-paused UI collectors/tickers, and IO-offloaded throttled Calendar sync). Implemented true contiguous RMSSD with BLE 1/1024s conversion, local-median artifact rejection, Option A legacy CSV scale isolation, and fixed graph Y-axis inversion & Overnight scaling."
 }
