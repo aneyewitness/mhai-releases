@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "6.2",
+  "versionCode": 63,
+  "versionName": "6.3",
   "apkUrl": "https://raw.githubusercontent.com/aneyewitness/mhai-releases/main/whoop-logger-latest.apk",
-  "changelog": "MHAI v6.2: Eliminated UI stalling & lag (O(1) date-indexed BaselineEngine with 30-day baseline cache, off-main-thread Weekly Review, isolated Hero/Live/Diagnostics recomposition so root MainScreen no longer recomposes every beat). Changed COPY ERROR to REPORT ERROR with autonomous GitHub Issues / Webhook crash reporting, plus background Auto-Update (auto-check every 4h, commit-SHA CDN-bypass pre-download, APK validation, 1-tap ready notification, and Automation settings dialog)."
+  "changelog": "MHAI v6.3 Hotfix: Fixed cold-start NullPointerException in BaselineEngine overnightCache (ConcurrentHashMap null value) when a night has <30 minutes of overnight data. Includes all v6.2 speedups, REPORT ERROR autonomous crash reporting, and background Auto-Update."
 }
