@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "6.1",
+  "versionCode": 62,
+  "versionName": "6.2",
   "apkUrl": "https://raw.githubusercontent.com/aneyewitness/mhai-releases/main/whoop-logger-latest.apk",
-  "changelog": "MHAI v6.1: Major battery rescue (~15%/day down to ~2-4%/day via O(1) BLE ring buffer, incremental baseline updates, hardware-filtered BLE scanning & saved-MAC autoConnect, lifecycle-paused UI collectors/tickers, and IO-offloaded throttled Calendar sync). Implemented true contiguous RMSSD with BLE 1/1024s conversion, local-median artifact rejection, Option A legacy CSV scale isolation, and fixed graph Y-axis inversion & Overnight scaling."
+  "changelog": "MHAI v6.2: Eliminated UI stalling & lag (O(1) date-indexed BaselineEngine with 30-day baseline cache, off-main-thread Weekly Review, isolated Hero/Live/Diagnostics recomposition so root MainScreen no longer recomposes every beat). Changed COPY ERROR to REPORT ERROR with autonomous GitHub Issues / Webhook crash reporting, plus background Auto-Update (auto-check every 4h, commit-SHA CDN-bypass pre-download, APK validation, 1-tap ready notification, and Automation settings dialog)."
 }
