@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "6.3",
+  "versionCode": 64,
+  "versionName": "6.4",
   "apkUrl": "https://raw.githubusercontent.com/aneyewitness/mhai-releases/main/whoop-logger-latest.apk",
-  "changelog": "MHAI v6.3 Hotfix: Fixed cold-start NullPointerException in BaselineEngine overnightCache (ConcurrentHashMap null value) when a night has <30 minutes of overnight data. Includes all v6.2 speedups, REPORT ERROR autonomous crash reporting, and background Auto-Update."
+  "changelog": "MHAI v6.4: Added Self-Aware Battery Guard (tracks per-app CPU duty cycle, ART GC/heap pressure, and BLE scan/disconnect churn; widens BLE scan backoff to 5m Safe Mode when strap is out of range; auto-reports sustained unhealthy usage to GitHub; adds App Battery & Health Guard card in Advanced Diagnostics + unobtrusive alert banner only when unhealthy). Also fixed CrashReporter to stamp the true crashed version in report titles."
 }
