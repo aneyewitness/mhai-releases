@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "6.4",
+  "versionCode": 65,
+  "versionName": "6.5",
   "apkUrl": "https://raw.githubusercontent.com/aneyewitness/mhai-releases/main/whoop-logger-latest.apk",
-  "changelog": "MHAI v6.4: Added Self-Aware Battery Guard (tracks per-app CPU duty cycle, ART GC/heap pressure, and BLE scan/disconnect churn; widens BLE scan backoff to 5m Safe Mode when strap is out of range; auto-reports sustained unhealthy usage to GitHub; adds App Battery & Health Guard card in Advanced Diagnostics + unobtrusive alert banner only when unhealthy). Also fixed CrashReporter to stamp the true crashed version in report titles."
+  "changelog": "MHAI v6.5: Fixed Issue #3 BLE watchdog storm (enforced 5m/10m cooldowns, tracked all BLE packets including HR-only so healthy links aren't disconnected, preserved Safe Mode backoff). Upgraded in-app Auto-Update with a prominent persistent Update Ready alert banner across all tabs, ON_RESUME auto-check, 1h background polling, and high-priority update notifications. Added 1-tap GitHub token setup link & auto-report hooks across BLE/Update/BatteryGuard."
 }
